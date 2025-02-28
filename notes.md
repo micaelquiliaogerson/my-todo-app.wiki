@@ -1,2 +1,0 @@
-Lucide 
-Angolia Search
